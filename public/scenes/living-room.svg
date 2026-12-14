@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F7EFE4"/>
+      <stop offset="1" stop-color="#EADBC6"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C99A6B"/>
+      <stop offset="1" stop-color="#A8784C"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8CCBF0"/>
+      <stop offset="1" stop-color="#DDF1FB"/>
+    </linearGradient>
+    <radialGradient id="lampGlow">
+      <stop offset="0" stop-color="#FFF4C4" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#FFF4C4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tv" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3B82C4"/>
+      <stop offset="1" stop-color="#7CC4F2"/>
+    </linearGradient>
+  </defs>
+
+  <!-- room -->
+  <rect width="1600" height="720" fill="url(#wall)"/>
+  <rect y="720" width="1600" height="280" fill="url(#floor)"/>
+  <g stroke="#B08355" stroke-width="3" opacity="0.6">
+    <line x1="0" y1="790" x2="1600" y2="790"/>
+    <line x1="0" y1="870" x2="1600" y2="870"/>
+    <line x1="0" y1="950" x2="1600" y2="950"/>
+    <line x1="300" y1="720" x2="300" y2="790"/>
+    <line x1="900" y1="720" x2="900" y2="790"/>
+    <line x1="1400" y1="720" x2="1400" y2="790"/>
+    <line x1="560" y1="790" x2="560" y2="870"/>
+    <line x1="1200" y1="790" x2="1200" y2="870"/>
+    <line x1="150" y1="870" x2="150" y2="950"/>
+    <line x1="1500" y1="870" x2="1500" y2="950"/>
+  </g>
+  <rect y="704" width="1600" height="18" fill="#FFFFFF" opacity="0.75"/>
+
+  <!-- window -->
+  <rect x="80" y="110" width="320" height="380" rx="6" fill="#FFFFFF"/>
+  <rect x="95" y="125" width="290" height="350" fill="url(#sky)"/>
+  <ellipse cx="170" cy="190" rx="45" ry="16" fill="#FFFFFF" opacity="0.9"/>
+  <ellipse cx="300" cy="230" rx="38" ry="13" fill="#FFFFFF" opacity="0.85"/>
+  <path d="M95 420 Q170 360 250 400 T385 380 V475 H95 Z" fill="#8BC48A"/>
+  <circle cx="320" cy="370" r="34" fill="#5E9E6A"/>
+  <rect x="316" y="380" width="8" height="40" fill="#7A5A3A"/>
+  <rect x="235" y="125" width="10" height="350" fill="#FFFFFF"/>
+  <rect x="95" y="295" width="290" height="10" fill="#FFFFFF"/>
+  <rect x="65" y="488" width="350" height="18" rx="4" fill="#FFFFFF"/>
+  <path d="M40 90 H120 Q105 300 125 520 H40 Z" fill="#D98E73"/>
+  <path d="M440 90 H360 Q375 300 355 520 H440 Z" fill="#D98E73"/>
+  <rect x="30" y="80" width="420" height="14" rx="7" fill="#8B6142"/>
+
+  <!-- floor lamp -->
+  <circle cx="470" cy="270" r="170" fill="url(#lampGlow)"/>
+  <polygon points="400,330 540,330 512,205 428,205" fill="#FFF1C1" stroke="#E5C979" stroke-width="4"/>
+  <rect x="465" y="330" width="10" height="420" fill="#5A4A3A"/>
+  <ellipse cx="470" cy="752" rx="62" ry="13" fill="#4A3B2E"/>
+
+  <!-- wall shelf with books -->
+  <rect x="700" y="300" width="320" height="14" rx="3" fill="#8B6142"/>
+  <rect x="716" y="215" width="26" height="85" fill="#C0392B"/>
+  <rect x="744" y="226" width="22" height="74" fill="#2E86AB"/>
+  <rect x="768" y="205" width="30" height="95" fill="#F4A259"/>
+  <rect x="800" y="222" width="24" height="78" fill="#5B8E7D"/>
+  <rect x="826" y="210" width="28" height="90" fill="#8E5572"/>
+  <rect x="856" y="230" width="22" height="70" fill="#E9C46A"/>
+  <rect x="880" y="214" width="26" height="86" fill="#264653"/>
+  <polygon points="910,300 934,300 962,228 940,220" fill="#E76F51"/>
+  <g fill="#FFFFFF" opacity="0.7">
+    <rect x="722" y="240" width="14" height="4"/><rect x="749" y="248" width="12" height="4"/>
+    <rect x="775" y="232" width="16" height="4"/><rect x="806" y="246" width="12" height="4"/>
+    <rect x="833" y="236" width="14" height="4"/><rect x="886" y="240" width="14" height="4"/>
+  </g>
+  <rect x="972" y="262" width="34" height="38" rx="4" fill="#C77D4E"/>
+  <ellipse cx="989" cy="250" rx="26" ry="18" fill="#6FAF6B"/>
+  <ellipse cx="978" cy="236" rx="12" ry="16" fill="#5E9E6A"/>
+
+  <!-- framed picture -->
+  <rect x="1080" y="190" width="130" height="100" rx="4" fill="#8B6142"/>
+  <rect x="1090" y="200" width="110" height="80" fill="#FCE9C7"/>
+  <path d="M1090 280 L1130 235 L1160 262 L1180 245 L1200 268 V280 Z" fill="#7FA88B"/>
+  <circle cx="1175" cy="222" r="10" fill="#F4A261"/>
+
+  <!-- rug -->
+  <ellipse cx="880" cy="868" rx="440" ry="92" fill="#D9C2A7"/>
+  <ellipse cx="880" cy="868" rx="400" ry="74" fill="none" stroke="#C4A07E" stroke-width="6"/>
+
+  <!-- sofa -->
+  <rect x="620" y="450" width="480" height="210" rx="34" fill="#6F9C9E"/>
+  <rect x="648" y="472" width="205" height="150" rx="26" fill="#80AEB0"/>
+  <rect x="868" y="472" width="205" height="150" rx="26" fill="#80AEB0"/>
+  <rect x="690" y="525" width="95" height="80" rx="22" fill="#E9C46A" transform="rotate(-8 737 565)"/>
+  <rect x="600" y="600" width="520" height="112" rx="26" fill="#5F8C8E"/>
+  <rect x="578" y="520" width="72" height="200" rx="30" fill="#6A9799"/>
+  <rect x="1070" y="520" width="72" height="200" rx="30" fill="#6A9799"/>
+  <rect x="612" y="710" width="16" height="22" fill="#4A3B2E"/>
+  <rect x="1092" y="710" width="16" height="22" fill="#4A3B2E"/>
+
+  <!-- side table with flowers -->
+  <rect x="1160" y="596" width="120" height="14" rx="4" fill="#8B6142"/>
+  <rect x="1172" y="610" width="10" height="120" fill="#6B4A33"/>
+  <rect x="1258" y="610" width="10" height="120" fill="#6B4A33"/>
+  <g stroke="#3E7D4F" stroke-width="5" fill="none">
+    <path d="M1220 540 Q1200 490 1190 450"/>
+    <path d="M1220 540 Q1222 480 1218 428"/>
+    <path d="M1220 540 Q1240 490 1252 455"/>
+    <path d="M1220 540 Q1185 500 1168 470"/>
+    <path d="M1220 540 Q1258 505 1272 482"/>
+  </g>
+  <ellipse cx="1196" cy="500" rx="16" ry="7" fill="#4C9A5E" transform="rotate(-30 1196 500)"/>
+  <ellipse cx="1246" cy="498" rx="16" ry="7" fill="#4C9A5E" transform="rotate(30 1246 498)"/>
+  <g>
+    <circle cx="1190" cy="448" r="20" fill="#E63946"/><circle cx="1190" cy="448" r="7" fill="#FFD166"/>
+    <circle cx="1218" cy="424" r="20" fill="#9B5DE5"/><circle cx="1218" cy="424" r="7" fill="#FFD166"/>
+    <circle cx="1252" cy="452" r="20" fill="#F4D35E"/><circle cx="1252" cy="452" r="7" fill="#E76F51"/>
+    <circle cx="1166" cy="470" r="17" fill="#F28AB2"/><circle cx="1166" cy="470" r="6" fill="#FFD166"/>
+    <circle cx="1274" cy="482" r="17" fill="#F4A261"/><circle cx="1274" cy="482" r="6" fill="#9B2226"/>
+  </g>
+  <path d="M1196 540 H1244 L1236 596 H1204 Z" fill="#4C6E91"/>
+  <rect x="1194" y="534" width="52" height="10" rx="4" fill="#5D82A8"/>
+
+  <!-- TV (switched on) -->
+  <rect x="1300" y="190" width="270" height="170" rx="10" fill="#1E2430"/>
+  <rect x="1312" y="202" width="246" height="146" fill="url(#tv)"/>
+  <path d="M1312 348 L1380 280 L1420 312 L1470 262 L1558 330 V348 Z" fill="#2F6E4E"/>
+  <circle cx="1500" cy="235" r="16" fill="#FFE8A3"/>
+  <rect x="1420" y="360" width="30" height="16" fill="#1E2430"/>
+
+  <!-- media console with books lying flat -->
+  <rect x="1300" y="590" width="280" height="125" rx="8" fill="#8B6142"/>
+  <line x1="1440" y1="600" x2="1440" y2="705" stroke="#6B4A33" stroke-width="4"/>
+  <circle cx="1425" cy="652" r="5" fill="#E5C979"/>
+  <circle cx="1455" cy="652" r="5" fill="#E5C979"/>
+  <rect x="1312" y="714" width="14" height="18" fill="#4A3B2E"/>
+  <rect x="1554" y="714" width="14" height="18" fill="#4A3B2E"/>
+  <rect x="1330" y="572" width="120" height="18" rx="2" fill="#2A9D8F"/>
+  <rect x="1338" y="556" width="104" height="16" rx="2" fill="#E9C46A"/>
+  <rect x="1334" y="542" width="112" height="14" rx="2" fill="#9D4EDD"/>
+  <rect x="1490" y="520" width="44" height="70" rx="8" fill="#3D4450"/>
+  <circle cx="1512" cy="548" r="12" fill="#2A2F38"/>
+  <circle cx="1512" cy="575" r="6" fill="#2A2F38"/>
+
+  <!-- coffee table -->
+  <polygon points="690,768 1090,768 1112,802 668,802" fill="#8B6142"/>
+  <rect x="668" y="802" width="444" height="20" rx="4" fill="#6B4A33"/>
+  <rect x="690" y="822" width="16" height="78" fill="#5A3E2B"/>
+  <rect x="1074" y="822" width="16" height="78" fill="#5A3E2B"/>
+
+  <!-- items on the coffee table -->
+  <rect x="742" y="738" width="38" height="40" rx="5" fill="#FFFFFF" stroke="#D8D2C8" stroke-width="2"/>
+  <path d="M780 748 Q798 752 796 762 Q794 772 780 770" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+  <ellipse cx="761" cy="740" rx="18" ry="4" fill="#8A5A3B"/>
+  <polygon points="812,776 930,772 940,796 820,800" fill="#F1FAEE"/>
+  <polygon points="818,780 924,776 928,784 822,788" fill="#E07A5F"/>
+  <!-- glasses case (decoy) -->
+  <ellipse cx="950" cy="789" rx="30" ry="10" fill="#3A3A44"/>
+  <!-- TV remote (challenge target, centre 1040,780) -->
+  <g transform="rotate(-6 1040 780)">
+    <rect x="1001" y="771" width="78" height="17" rx="8" fill="#2D2D34"/>
+    <circle cx="1013" cy="779.5" r="4" fill="#E63946"/>
+    <circle cx="1028" cy="779.5" r="2.5" fill="#9AA0AA"/>
+    <circle cx="1038" cy="779.5" r="2.5" fill="#9AA0AA"/>
+    <circle cx="1048" cy="779.5" r="2.5" fill="#9AA0AA"/>
+    <circle cx="1058" cy="779.5" r="2.5" fill="#9AA0AA"/>
+    <circle cx="1068" cy="779.5" r="2.5" fill="#9AA0AA"/>
+  </g>
+</svg>

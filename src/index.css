@@ -1,0 +1,321 @@
+@import 'tailwindcss';
+
+@theme {
+  /* Light, airy palette (default).
+     "navy" = primary text, "surface" = cards, "well" = inset areas,
+     "accent" = primary buttons, "ink" = darkest colour (text on gold). */
+  --color-ink: #0b1220;
+  --color-bg: #071a1e;
+  /* light panel that sits beside the dark picture area */
+  --color-panel: #f4f9f9;
+  --color-surface: #ffffff;
+  --color-surface-2: #f8fafc;
+  --color-well: #f1f5f8;
+  --color-accent: #2dd4bf;
+  --color-on-accent: #04312d;
+  /* text that sits directly on the deep-teal page background */
+  --color-on-bg: #ffffff;
+  --color-on-bg-soft: rgb(214 234 236 / 0.8);
+  --color-mint: #5eead4;
+  --color-teal: #14b8a6;
+  --color-teal-dark: #0f766e;
+  --color-teal-deep: #115e59;
+  --color-teal-soft: #e6f6f4;
+  --color-navy: #13263a;
+  --color-navy-soft: #5a6b7e;
+  --color-sky: #eef3f7;
+  --color-success: #15803d;
+  --color-warm: #b45309;
+  --color-gold: #f2b631;
+  --color-gold-dark: #8a5a00;
+  --color-gold-soft: #fdf5df;
+  --color-grape: #6d5bd0;
+  --color-grape-soft: #efecfb;
+  --color-coral: #c2412d;
+
+  --font-sans: 'Manrope Variable', 'Segoe UI', system-ui, sans-serif;
+
+  --shadow-card: 0 1px 2px rgb(19 38 58 / 0.04), 0 8px 24px -12px rgb(19 38 58 / 0.12);
+  --shadow-glow: 0 0 0 2px #14b8a6, 0 0 0 6px rgb(20 184 166 / 0.15);
+}
+
+/* Alternative dark "game console" palette: set data-theme="dark" on <html>. */
+[data-theme='dark'] {
+  color-scheme: dark;
+  --color-ink: #070b14;
+  --color-bg: #0b111d;
+  --color-surface: #121a29;
+  --color-surface-2: #182234;
+  --color-well: rgb(7 11 20 / 0.4);
+  --color-accent: #2dd4bf;
+  --color-on-accent: #070b14;
+  --color-teal: #2dd4bf;
+  --color-teal-dark: #2dd4bf;
+  --color-teal-deep: #7eeadb;
+  --color-teal-soft: #11302f;
+  --color-navy: #e8eef6;
+  --color-navy-soft: #94a3b8;
+  --color-sky: #1a2436;
+  --color-success: #22a565;
+  --color-warm: #e08a1e;
+  --color-gold-dark: #f6c343;
+  --color-gold-soft: #2a2312;
+  --color-coral: #f07a6a;
+  --shadow-card: 0 12px 32px -16px rgb(0 0 0 / 0.7);
+}
+
+/* 18px base text for older readers – every rem-based size scales with it. */
+html {
+  font-size: 112.5%;
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-navy);
+  font-family: var(--font-sans);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---------- Background: near-black teal (the dark half of dark + light) ---------- */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(60% 50% at 30% 0%, rgb(45 212 191 / 0.1), transparent 70%),
+    var(--color-bg);
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+
+/* Strong, always-visible keyboard focus */
+:focus-visible {
+  outline: 3px solid var(--color-teal-dark);
+  outline-offset: 3px;
+  border-radius: 10px;
+}
+/* headings focused by script (tabindex=-1) to guide screen readers get no ring */
+[tabindex='-1']:focus {
+  outline: none;
+}
+.on-dark :focus-visible,
+.on-dark:focus-visible {
+  outline-color: #ffffff;
+}
+
+/* Glassmorphism cards for pop-ups and labels (UI chrome is never blurred) */
+.glass {
+  background: rgb(255 255 255 / 0.86);
+  -webkit-backdrop-filter: blur(14px) saturate(1.4);
+  backdrop-filter: blur(14px) saturate(1.4);
+  border: 1px solid rgb(255 255 255 / 0.6);
+  box-shadow: var(--shadow-card);
+}
+[data-theme='dark'] .glass {
+  background: rgb(10 16 28 / 0.72);
+  border-color: rgb(255 255 255 / 0.1);
+}
+
+/* Kiosk attract screen */
+@keyframes attract-breathe {
+  0%,
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgb(255 255 255 / 0.55);
+  }
+  50% {
+    transform: scale(1.05);
+    box-shadow: 0 0 0 22px rgb(255 255 255 / 0);
+  }
+}
+.attract-pulse {
+  animation: attract-breathe 2.4s ease-in-out infinite;
+}
+@keyframes attract-swap {
+  0%,
+  40% {
+    opacity: 0;
+  }
+  50%,
+  90% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+.attract-swap {
+  animation: attract-swap 7s ease-in-out infinite;
+}
+
+/* Game: shimmering XP bar */
+@keyframes xp-shine {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(250%);
+  }
+}
+.xp-shine::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  width: 40%;
+  background: linear-gradient(90deg, transparent, rgb(255 255 255 / 0.55), transparent);
+  animation: none;
+  display: none;
+}
+/* Game: chunky card edge */
+.tnum {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+}
+/* small uppercase label used across the game HUD */
+.eyebrow {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-navy-soft);
+}
+.game-card {
+  border: 1px solid rgb(19 38 58 / 0.07);
+  box-shadow: var(--shadow-card);
+}
+[data-theme='dark'] .game-card {
+  border-color: rgb(255 255 255 / 0.07);
+}
+.glow {
+  box-shadow: 0 0 0 1px rgb(20 184 166 / 0.35), 0 6px 20px -8px rgb(20 184 166 / 0.35);
+}
+/* Journey: pulsing ring on the next level to play */
+@keyframes node-pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgb(20 184 166 / 0.45);
+  }
+  100% {
+    box-shadow: 0 0 0 14px rgb(20 184 166 / 0);
+  }
+}
+.node-pulse {
+  animation: node-pulse 1.8s ease-out infinite;
+}
+
+/* ---------- Liquid view toggle (intro screen) ---------- */
+/* rippling front edge of the sideways fill */
+@keyframes liquid-ripple {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-50%);
+  }
+}
+.liquid-ripple {
+  animation: liquid-ripple 1.6s linear infinite;
+}
+
+/* Intro screen: slowly drifting background glows */
+@keyframes intro-drift {
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+  33% {
+    transform: translate(4%, 6%) scale(1.06);
+  }
+  66% {
+    transform: translate(-5%, 2%) scale(0.95);
+  }
+}
+.intro-blob {
+  animation: intro-drift 22s ease-in-out infinite;
+}
+.intro-blob-2 {
+  animation-duration: 28s;
+  animation-delay: -9s;
+}
+.intro-blob-3 {
+  animation-duration: 34s;
+  animation-delay: -17s;
+}
+
+/* Mode screen: cards hanging from a thread sway gently; the picked one hangs still */
+@keyframes hang-swing {
+  0%,
+  100% {
+    rotate: var(--tilt, 0deg);
+  }
+  50% {
+    rotate: calc(var(--tilt, 0deg) * -0.5);
+  }
+}
+.hang-swing {
+  rotate: var(--tilt, 0deg);
+  animation: hang-swing 4.5s ease-in-out infinite;
+  transition: rotate 0.4s ease, translate 0.4s ease;
+}
+.hang-swing.is-picked {
+  animation: none;
+  rotate: 0deg;
+  translate: 0 4px;
+}
+
+/* hero text fades up when another level is chosen */
+@keyframes hero-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+
+/* Hide scrollbars everywhere (page, dialogs, panels) – scrolling still works
+   with the wheel, touch, keyboard and trackpad. */
+* {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+*::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .node-pulse {
+    animation: none;
+  }
+  .xp-shine::after {
+    animation: none;
+    display: none;
+  }
+  .attract-pulse,
+  .attract-swap,
+  .liquid-ripple,
+  .intro-blob,
+  .hang-swing {
+    animation: none;
+  }
+  .attract-swap {
+    opacity: 0.5;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+  }
+}

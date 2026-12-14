@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <linearGradient id="table" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#CFA67C"/>
+      <stop offset="1" stop-color="#AE825B"/>
+    </linearGradient>
+    <radialGradient id="screenGlow">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="8" dy="12" stdDeviation="10" flood-color="#5A3E2B" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <!-- wooden table -->
+  <rect width="1600" height="1000" fill="url(#table)"/>
+  <g stroke="#9C7350" stroke-width="3" fill="none" opacity="0.5">
+    <path d="M0 140 Q400 120 800 150 T1600 130"/>
+    <path d="M0 360 Q420 340 820 372 T1600 350"/>
+    <path d="M0 600 Q380 580 800 610 T1600 590"/>
+    <path d="M0 830 Q420 812 820 840 T1600 820"/>
+  </g>
+
+  <!-- newspaper -->
+  <g transform="rotate(4 1180 320)" filter="url(#shadow)">
+    <rect x="860" y="70" width="640" height="500" fill="#F4F1EA"/>
+    <text x="1180" y="135" font-family="Georgia, 'Times New Roman', serif" font-size="54" font-weight="700" fill="#1F1F1F" text-anchor="middle">THE DAILY NEWS</text>
+    <rect x="890" y="150" width="580" height="4" fill="#1F1F1F"/>
+    <text x="890" y="198" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="700" fill="#1F1F1F">Health Camp Offers Free Eye Screening</text>
+    <g font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#333333">
+      <text x="890" y="232">Residents over 50 are invited to a free</text>
+      <text x="890" y="252">eye screening this Saturday from 9 AM</text>
+      <text x="890" y="272">to 1 PM at the community hall. Doctors</text>
+      <text x="890" y="292">will check for cataracts, glaucoma and</text>
+      <text x="890" y="312">other common conditions. No booking is</text>
+      <text x="890" y="332">needed. Please bring your current glasses.</text>
+    </g>
+    <rect x="1190" y="216" width="280" height="130" fill="#C9D6DF"/>
+    <circle cx="1260" cy="270" r="26" fill="#9FB3C2"/>
+    <path d="M1190 346 L1270 290 L1330 330 L1390 280 L1470 346 Z" fill="#9FB3C2"/>
+    <g fill="#B9B5AC">
+      <rect x="890" y="364" width="270" height="7"/><rect x="890" y="380" width="260" height="7"/><rect x="890" y="396" width="270" height="7"/>
+      <rect x="890" y="412" width="240" height="7"/><rect x="890" y="428" width="270" height="7"/><rect x="890" y="444" width="255" height="7"/>
+      <rect x="890" y="460" width="270" height="7"/><rect x="890" y="476" width="200" height="7"/>
+      <rect x="1190" y="364" width="280" height="7"/><rect x="1190" y="380" width="270" height="7"/><rect x="1190" y="396" width="280" height="7"/>
+      <rect x="1190" y="412" width="250" height="7"/><rect x="1190" y="428" width="280" height="7"/><rect x="1190" y="444" width="265" height="7"/>
+      <rect x="1190" y="460" width="280" height="7"/><rect x="1190" y="476" width="230" height="7"/>
+      <rect x="890" y="504" width="580" height="7"/><rect x="890" y="520" width="560" height="7"/><rect x="890" y="536" width="580" height="7"/>
+    </g>
+  </g>
+
+  <!-- medicine box -->
+  <g filter="url(#shadow)">
+    <rect x="880" y="650" width="360" height="190" rx="10" fill="#FFFFFF"/>
+    <rect x="880" y="650" width="360" height="44" rx="10" fill="#0F8B8D"/>
+    <rect x="880" y="680" width="360" height="14" fill="#0F8B8D"/>
+    <text x="900" y="681" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">TABLETS 500 mg</text>
+    <g font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#222222">
+      <text x="900" y="726" font-weight="700">Dosage:</text>
+      <text x="900" y="748">Take 1 tablet twice a day</text>
+      <text x="900" y="768">after meals.</text>
+      <text x="900" y="796" font-size="12">Do not take more than 4 tablets in 24 hours.</text>
+      <text x="900" y="816" font-size="12">Keep out of reach of children.</text>
+    </g>
+  </g>
+
+  <!-- reading glasses -->
+  <g fill="none" stroke="#2B2B2B" stroke-width="7">
+    <circle cx="1330" cy="700" r="52"/><circle cx="1460" cy="700" r="52"/>
+    <path d="M1382 694 Q1395 680 1408 694"/>
+    <path d="M1278 690 L1230 640"/><path d="M1512 690 L1560 640"/>
+  </g>
+  <g fill="#DDEFF7" opacity="0.35"><circle cx="1330" cy="700" r="48"/><circle cx="1460" cy="700" r="48"/></g>
+
+  <!-- tea cup -->
+  <circle cx="1420" cy="890" r="70" fill="#FFFFFF" filter="url(#shadow)"/>
+  <circle cx="1420" cy="890" r="52" fill="#B5763A"/>
+  <circle cx="1420" cy="890" r="44" fill="#C98A4B"/>
+  <rect x="1486" y="878" width="40" height="22" rx="10" fill="#FFFFFF"/>
+
+  <!-- phone -->
+  <circle cx="560" cy="500" r="430" fill="url(#screenGlow)"/>
+  <g filter="url(#shadow)">
+    <rect x="360" y="80" width="400" height="840" rx="52" fill="#1C1F26"/>
+  </g>
+  <rect x="378" y="98" width="364" height="804" rx="40" fill="#FFFFFF"/>
+  <rect x="520" y="110" width="80" height="22" rx="11" fill="#1C1F26"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#111111">
+    <text x="410" y="128" font-size="18" font-weight="700">9:41</text>
+    <rect x="684" y="114" width="34" height="16" rx="4" fill="none" stroke="#111111" stroke-width="2"/>
+    <rect x="687" y="117" width="24" height="10" rx="2"/>
+  </g>
+  <rect x="378" y="150" width="364" height="78" fill="#F1F5F9"/>
+  <circle cx="425" cy="189" r="24" fill="#0F8B8D"/>
+  <path d="M411 189 Q425 174 439 189 Q425 204 411 189 Z" fill="#FFFFFF"/>
+  <circle cx="425" cy="189" r="5" fill="#0F8B8D"/>
+  <text x="462" y="185" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#111111">Eye Care Centre</text>
+  <text x="462" y="210" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#5B6470">Text message</text>
+
+  <!-- the appointment message -->
+  <rect x="398" y="258" width="318" height="282" rx="24" fill="#E5E7EB"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#111111">
+    <text x="418" y="296">Hello! Your eye check-up</text>
+    <text x="418" y="326">is confirmed for</text>
+    <text x="418" y="356">Thursday, 12 March</text>
+    <text x="418" y="386">at 10:30 AM.</text>
+    <text x="418" y="426">Please arrive 15 minutes</text>
+    <text x="418" y="456">early and bring your</text>
+    <text x="418" y="486">current glasses.</text>
+    <text x="418" y="516">Reply C to confirm.</text>
+  </g>
+  <text x="418" y="562" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#5B6470">Today 9:38 AM</text>
+
+  <rect x="508" y="588" width="214" height="56" rx="24" fill="#0F8B8D"/>
+  <text x="530" y="623" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#FFFFFF">C – Thank you!</text>
+
+  <rect x="398" y="820" width="270" height="52" rx="26" fill="#F1F5F9" stroke="#D5DBE1" stroke-width="2"/>
+  <text x="420" y="853" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#8A939E">Message</text>
+  <circle cx="700" cy="846" r="26" fill="#0F8B8D"/>
+  <path d="M690 846 L712 846 M703 836 L713 846 L703 856" stroke="#FFFFFF" stroke-width="4" fill="none" stroke-linecap="round"/>
+</svg>

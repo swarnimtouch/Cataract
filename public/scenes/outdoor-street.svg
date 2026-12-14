@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7FB7E6"/>
+      <stop offset="0.7" stop-color="#F6D7B0"/>
+      <stop offset="1" stop-color="#FFD8A8"/>
+    </linearGradient>
+    <radialGradient id="sunGlow">
+      <stop offset="0" stop-color="#FFF7D6" stop-opacity="1"/>
+      <stop offset="0.35" stop-color="#FFE9A8" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#FFE9A8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFF6CC" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#FFF6CC" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="620" fill="url(#sky)"/>
+  <circle cx="1340" cy="170" r="150" fill="url(#sunGlow)"/>
+  <circle cx="1340" cy="170" r="55" fill="#FFF4C2"/>
+
+  <!-- distant buildings -->
+  <g fill="#9DB4C0">
+    <rect x="420" y="250" width="150" height="360"/>
+    <rect x="590" y="190" width="120" height="420"/>
+    <rect x="890" y="230" width="170" height="380"/>
+    <rect x="1140" y="290" width="140" height="320"/>
+    <rect x="1450" y="240" width="150" height="370"/>
+  </g>
+  <g fill="#B9CCD6">
+    <rect x="440" y="280" width="24" height="30"/><rect x="480" y="280" width="24" height="30"/><rect x="520" y="280" width="24" height="30"/>
+    <rect x="440" y="340" width="24" height="30"/><rect x="480" y="340" width="24" height="30"/><rect x="520" y="340" width="24" height="30"/>
+    <rect x="610" y="220" width="22" height="28"/><rect x="650" y="220" width="22" height="28"/>
+    <rect x="610" y="280" width="22" height="28"/><rect x="650" y="280" width="22" height="28"/>
+    <rect x="910" y="260" width="26" height="30"/><rect x="950" y="260" width="26" height="30"/><rect x="990" y="260" width="26" height="30"/>
+    <rect x="910" y="320" width="26" height="30"/><rect x="950" y="320" width="26" height="30"/><rect x="990" y="320" width="26" height="30"/>
+    <rect x="1470" y="270" width="26" height="30"/><rect x="1510" y="270" width="26" height="30"/><rect x="1550" y="270" width="26" height="30"/>
+  </g>
+  <rect x="720" y="420" width="160" height="190" fill="#88A2B0"/>
+  <rect x="1290" y="400" width="150" height="210" fill="#88A2B0"/>
+
+  <!-- near building with entrance steps -->
+  <rect x="0" y="110" width="420" height="455" fill="#D9B8A0"/>
+  <rect x="0" y="96" width="430" height="20" fill="#C29C82"/>
+  <g fill="#7FA9C4" stroke="#FFFFFF" stroke-width="6">
+    <rect x="40" y="160" width="90" height="100"/><rect x="170" y="160" width="90" height="100"/><rect x="300" y="160" width="90" height="100"/>
+    <rect x="40" y="300" width="90" height="100"/><rect x="300" y="300" width="90" height="100"/>
+  </g>
+  <rect x="205" y="410" width="110" height="150" rx="4" fill="#6B4A33"/>
+  <circle cx="296" cy="490" r="6" fill="#E5C979"/>
+  <rect x="190" y="400" width="140" height="14" fill="#C29C82"/>
+  <!-- steps (fall risk) -->
+  <rect x="190" y="560" width="140" height="22" fill="#CFC9BF"/>
+  <rect x="190" y="580" width="140" height="4" fill="#9E978C"/>
+  <rect x="172" y="584" width="176" height="22" fill="#C8C2B8"/>
+  <rect x="172" y="604" width="176" height="4" fill="#9E978C"/>
+  <rect x="154" y="608" width="212" height="22" fill="#C1BBB1"/>
+  <rect x="154" y="628" width="212" height="4" fill="#9E978C"/>
+
+  <!-- pavement and kerb -->
+  <rect y="565" width="1600" height="72" fill="#D8D3CB"/>
+  <rect x="0" y="608" width="154" height="29" fill="#D8D3CB"/>
+  <g stroke="#C2BCB3" stroke-width="3">
+    <line x1="460" y1="565" x2="440" y2="637"/><line x1="620" y1="565" x2="600" y2="637"/>
+    <line x1="780" y1="565" x2="760" y2="637"/><line x1="1100" y1="565" x2="1080" y2="637"/>
+    <line x1="1260" y1="565" x2="1240" y2="637"/><line x1="1420" y1="565" x2="1400" y2="637"/>
+  </g>
+  <rect y="637" width="1600" height="18" fill="#A8A096"/>
+
+  <!-- road -->
+  <rect y="655" width="1600" height="345" fill="#5B6168"/>
+  <g fill="#F2F2F2">
+    <rect x="60" y="822" width="120" height="12" rx="3"/><rect x="1180" y="822" width="120" height="12" rx="3"/>
+    <rect x="1400" y="822" width="120" height="12" rx="3"/>
+  </g>
+  <!-- zebra crossing -->
+  <g fill="#F5F5F5">
+    <polygon points="770,668 1010,668 1014,690 766,690"/>
+    <polygon points="762,712 1018,712 1023,738 757,738"/>
+    <polygon points="752,762 1028,762 1034,792 746,792"/>
+    <polygon points="740,818 1040,818 1047,852 733,852"/>
+    <polygon points="726,880 1054,880 1062,918 718,918"/>
+    <polygon points="710,946 1070,946 1078,990 702,990"/>
+  </g>
+
+  <!-- street lamp -->
+  <rect x="848" y="230" width="10" height="410" fill="#4A5560"/>
+  <path d="M853 230 Q853 200 890 200 H915" fill="none" stroke="#4A5560" stroke-width="9"/>
+  <rect x="900" y="196" width="40" height="14" rx="6" fill="#4A5560"/>
+
+  <!-- decoy sign 1: no parking (round) -->
+  <rect x="566" y="330" width="9" height="310" fill="#6C757D"/>
+  <circle cx="570" cy="300" r="46" fill="#1D4ED8" stroke="#D62828" stroke-width="10"/>
+  <line x1="538" y1="268" x2="602" y2="332" stroke="#D62828" stroke-width="10"/>
+
+  <!-- TARGET: pedestrian crossing sign (centre 1061,305) -->
+  <rect x="1056" y="355" width="10" height="285" fill="#6C757D"/>
+  <rect x="1006" y="250" width="110" height="110" rx="10" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="5"/>
+  <polygon points="1061,264 1108,346 1014,346" fill="#FFFFFF"/>
+  <g fill="#111111">
+    <circle cx="1064" cy="292" r="6"/>
+    <path d="M1061 300 L1054 320 L1046 336 M1058 314 L1068 336 M1060 304 L1072 312 M1060 304 L1048 312" stroke="#111111" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <rect x="1030" y="338" width="10" height="4"/><rect x="1046" y="338" width="10" height="4"/>
+    <rect x="1066" y="338" width="10" height="4"/><rect x="1082" y="338" width="10" height="4"/>
+  </g>
+
+  <!-- decoy sign 2: parking (blue square) -->
+  <rect x="1416" y="380" width="9" height="260" fill="#6C757D"/>
+  <rect x="1370" y="290" width="100" height="100" rx="10" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="5"/>
+  <text x="1420" y="370" font-family="Arial, Helvetica, sans-serif" font-size="78" font-weight="700" fill="#FFFFFF" text-anchor="middle">P</text>
+
+  <!-- people (faces) -->
+  <g>
+    <rect x="1170" y="470" width="60" height="110" rx="24" fill="#E76F51"/>
+    <rect x="1176" y="570" width="20" height="70" rx="8" fill="#264653"/>
+    <rect x="1204" y="570" width="20" height="70" rx="8" fill="#264653"/>
+    <circle cx="1200" cy="438" r="28" fill="#E0AC69"/>
+    <path d="M1172 432 Q1176 404 1200 406 Q1226 404 1230 432 Q1214 418 1172 432 Z" fill="#3D2B1F"/>
+    <circle cx="1190" cy="440" r="3.5" fill="#222222"/><circle cx="1210" cy="440" r="3.5" fill="#222222"/>
+    <path d="M1190 452 Q1200 460 1210 452" fill="none" stroke="#7A3E2B" stroke-width="3" stroke-linecap="round"/>
+
+    <rect x="1262" y="480" width="58" height="104" rx="24" fill="#2A9D8F"/>
+    <rect x="1268" y="574" width="20" height="66" rx="8" fill="#3D405B"/>
+    <rect x="1294" y="574" width="20" height="66" rx="8" fill="#3D405B"/>
+    <circle cx="1291" cy="450" r="27" fill="#8D5524"/>
+    <path d="M1264 446 Q1266 418 1291 418 Q1318 418 1318 446 Q1300 434 1264 446 Z" fill="#DADADA"/>
+    <circle cx="1282" cy="452" r="3.5" fill="#111111"/><circle cx="1300" cy="452" r="3.5" fill="#111111"/>
+    <path d="M1282 463 Q1291 470 1300 463" fill="none" stroke="#4A2511" stroke-width="3" stroke-linecap="round"/>
+    <rect x="1316" y="520" width="8" height="120" fill="#6B4A33" transform="rotate(8 1320 580)"/>
+  </g>
+
+  <!-- car with headlights on -->
+  <polygon points="590,780 1000,700 1000,880 590,830" fill="url(#beam)"/>
+  <path d="M120 860 V790 Q120 770 150 765 L230 755 L300 690 Q312 680 330 680 H470 Q490 680 505 692 L570 755 L600 765 Q615 770 615 790 V860 Z" fill="#C1121F"/>
+  <path d="M245 755 L305 700 H390 V755 Z" fill="#A8DADC"/>
+  <path d="M405 700 H470 Q482 700 490 710 L535 755 H405 Z" fill="#A8DADC"/>
+  <rect x="392" y="700" width="13" height="56" fill="#C1121F"/>
+  <rect x="120" y="820" width="495" height="18" fill="#8D0E18"/>
+  <circle cx="230" cy="868" r="44" fill="#1F1F1F"/><circle cx="230" cy="868" r="18" fill="#9AA0AA"/>
+  <circle cx="500" cy="868" r="44" fill="#1F1F1F"/><circle cx="500" cy="868" r="18" fill="#9AA0AA"/>
+  <ellipse cx="600" cy="790" rx="14" ry="16" fill="#FFF7D6"/>
+  <rect x="120" y="784" width="14" height="22" rx="3" fill="#FF6B6B"/>
+</svg>
